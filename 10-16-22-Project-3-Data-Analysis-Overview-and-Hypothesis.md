@@ -21,7 +21,7 @@ Leverage key words associated to each database publication to understand the tre
 
 3. What is the proportion available vs unavailable databases using "Human", "Mice" and "Bacteria" as key-word?
 
-**Hypothesis** : Data bases using "Human", "Mice" and "Bacteria" as key-word will be have same rate of availability as databases not using these as key-words.
+**Hypothesis** : Data bases using "Human", "Mice" and "Bacteria" as key-word will have same rate of availability as databases not using these as key-words.
 
 **Methods** : Proportion of available and unavailable databases using "Human", "Mice" and "Bacteria" as key-word and those without.
 
